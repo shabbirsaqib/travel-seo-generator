@@ -1,0 +1,26 @@
+{
+  "name": "travel-seo-generator",
+  "version": "1.0.0",
+  "description": "Professional Travel SEO Content Generator and Analyzer for tour admin panels",
+  "main": "server/index.js",
+  "scripts": {
+    "install:all": "npm install && cd client && npm install",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "dev": "concurrently \"node server/index.js\" \"cd client && npm run dev\"",
+    "dev:server": "node server/index.js",
+    "server": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "openai": "^4.20.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
